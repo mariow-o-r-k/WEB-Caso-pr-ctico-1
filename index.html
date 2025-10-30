@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Flores - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="sidebar-collapsed">
+
+    <button id="sidebar-toggle" class="sidebar-toggle-btn"><i class="fas fa-bars"></i></button>
+
+    <nav class="sidebar collapsed">
+        <div class="sidebar-header"></div>        
+        <ul>
+            <li><a href="#inicio" class="nav-link active"><i class="fas fa-home"></i><span>Inicio</span></a></li>
+            <li><a href="#tecnologias" class="nav-link"><i class="fas fa-cogs"></i><span>Tecnologías empleadas</span></a></li>
+            <li><a href="#privacidad" class="nav-link"><i class="fas fa-shield-alt"></i><span>Privacidad</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="content expanded">
+        <section id="inicio" class="page active">
+            <div class="intro-container">
+                <h1 class="name">Mario Flores</h1>
+                <p class="department">Dirección General de Tráfico - Gerencia Informática</p>
+                <div class="more-info-collapsible">
+                    <p><strong>Estudios:</strong> Grado en Ingeniería Informática</p>
+                    <p><strong>Profesión Actual:</strong> Técnico Auxiliar de Informática</p>
+                    <p><strong>Especialización:</strong> Desarrollo Web, Gestión de BBDD, Diseño gráfico, Contendores Docker</p>
+                    <p><strong>Idiomas:</strong> Inglés nivel B2 </p>
+                </div>
+                <button id="toggleMoreInfo" class="toggle-button">Ver más</button>
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Programación e Inteligencia Artificial" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologias" class="page">
+            <h2>Tecnologías empleadas</h2>
+            <div class="section-content-wrapper">
+                <div class="text-content">
+                    <p>Esta es una "Single Page Application" (SPA) creada desde cero con un enfoque minimalista y moderno, utilizando un conjunto de tecnologías web estándar y herramientas de IA de última generación.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i><strong>HTML5:</strong> Se ha utilizado para construir una estructura semántica, accesible y bien organizada, que sirve como el esqueleto de la aplicación.</li>
+                        <li><i class="fas fa-check-circle"></i><strong>CSS3:</strong> Imprescindible para el diseño visual. Se ha usado Flexbox para una maquetación fluida y adaptable, y animaciones sutiles con `keyframes` y `transitions` para mejorar la experiencia de usuario.</li>
+                        <li><i class="fas fa-check-circle"></i><strong>JavaScript (ES6):</strong> Es el motor que impulsa la interactividad de la página, permitiendo la navegación entre secciones sin recargas y gestionando los elementos dinámicos como el menú desplegable.</li>
+                        <li><i class="fas fa-check-circle"></i><strong>Gemini Code Assist:</strong> Esta herramienta de IA, integrada en VSCode, ha sido fundamental para acelerar el desarrollo, generar código base, sugerir mejoras y refactorizar partes del proyecto.</li>
+                    </ul>
+                    <p class="course-mention">Esta página ha sido desarrollada como parte de la actividad "Caso práctico 1: Web en menos de 1h" del curso "Programación con Inteligencia Artificial. Introducción y gestión con LLMs".</p>
+                </div>
+                <div class="image-content">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Placa de circuito electrónico" class="section-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="privacidad" class="page">
+            <h2>Compromiso con la Privacidad</h2>
+            <div class="section-content-wrapper">
+                <div class="text-content">
+                    <p>Tu privacidad es una prioridad fundamental. Esta página ha sido diseñada con un enfoque de "privacidad por defecto", lo que significa que no se recopila, almacena ni procesa ningún tipo de información personal sobre ti.</p>
+                    <p>Puedes navegar con total tranquilidad, sabiendo que:</p>
+                    <ul>
+                        <li><strong>No hay Cookies de seguimiento:</strong> No utilizamos cookies para rastrear tu comportamiento ni para fines publicitarios.</li>
+                        <li><strong>Sin Análisis de Terceros:</strong> No integramos herramientas como Google Analytics. Tu visita es completamente anónima y no se envía a ningún servidor externo.</li>
+                        <li><strong>Cero Recopilación de Datos:</strong> No hay formularios de contacto, registros ni ninguna otra funcionalidad que solicite o guarde tus datos personales.</li>
+                    </ul>
+                    <p>Este sitio web es un espacio seguro y transparente, creado únicamente con fines de demostración y portfolio personal.</p>
+                </div>
+                <div class="image-content">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1911&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Privacidad y seguridad de datos" class="section-image">
+                </div>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <div class="theme-switcher">
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span id="theme-label">Cambiar a modo dark</span>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
